@@ -1,0 +1,131 @@
+header{
+  width: 100%;
+  height: 100px;
+  background-color: #999;
+  display: flex;
+  align-items: center;
+justify-content: center;
+}
+.header_words{
+align-items: center;
+justify-content: center;
+}
+footer{
+  width: 100%;
+  height: 100px;
+  background-color: #999;
+  display: flex;
+  align-items: center;
+justify-content: center;
+bottom: 0;
+}
+
+
+
+
+
+.rut {
+  display: grid;
+  grid-gap: var(--gutter);
+  grid-template-columns: repeat(3, 1fr);
+    column-gap: 15px;
+}
+
+.blok_1 {
+  width: 100%; /* Лучше 100%, чтобы занять всю ширину ячейки */
+  height: 340px;
+  overflow: hidden;
+  box-sizing: border-box;
+  display: flex;
+   justify-content: center; /* по горизонтали */
+  align-items: center;
+ opacity: 2;
+ column-gap: 15px;
+    border-radius: 12px;
+position: relative;
+background-color: #999;
+   text-decoration: none;
+}
+
+.blok_1_image {
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.7;
+  z-index: 1;
+transition: 2.3s ease;
+}
+a{
+  text-decoration: none;
+}
+
+
+
+.text_1 {
+    font-size: 24px;
+   align-items: center;
+   font-weight: 550;
+   z-index: 3;
+   text-decoration: none;
+   color: black;
+   line-height: 9px;
+}
+
+.s-article {
+    padding-top: 5%;
+    padding-bottom: 5%;
+}
+
+.imagg{
+
+}
+
+
+
+
+
+@media only screen and (max-width:767px){
+.rut {
+  display: grid;
+  grid-gap: var(--gutter);
+  grid-template-columns: repeat(1, 1fr);
+    column-gap: 0px;
+      row-gap: 15px; 
+}
+.blok_1{ column-gap: 15px;
+width: 80%;
+height: 260px;
+margin-left: 10%;
+
+
+}
+.text_1 {
+    font-size: 22px;
+}
+}
+@media only screen and (max-width:527px){
+.text_1 {
+    font-size: 18px;
+}
+}
+.ibg{
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    img{display: none;}
+    }
+    
+    .ibg img {
+        visibility: hidden;
+    width: 0;
+    height: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+   
+    }
